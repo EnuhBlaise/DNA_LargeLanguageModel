@@ -1,0 +1,19 @@
+# Notes, reports, and presentation materials
+NOTES.md
+REPORT.md
+*.ppt
+*.pptx
+*.key
+/docs/*.html
+/docs/_config.yml
+
+# Local editor, notebook, Python, and operating system files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/

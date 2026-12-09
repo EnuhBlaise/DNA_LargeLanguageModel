@@ -10,7 +10,11 @@ A hands-on tutorial for training a DNA language model from scratch on **real gen
 | File | What it is | (of course, I will update this as the project grows)
 |------|-----------|
 | `dna_language_model_tutorial.ipynb` | The main event. A runnable notebook that downloads real genomes, builds a Transformer from scratch in PyTorch, trains it, evaluates it, and generates new DNA. Explanations interleaved with code. |
+| `dna_ablation_heads_and_blocks.ipynb` | Controlled research ablation notebook investigating how attention head size (`d_h`), block depth (`n_layer`), block width (`n_embd`), and FFN expansion (`ffn_mult`) impact prediction perplexity, biological k-mer fidelity, and attention patterns. |
+| `dna_mechanistic_interpretability.ipynb` | Side-by-side behavioral and mechanistic interpretability study comparing `Baseline` (341K) vs. `Comb_L4` (1.20M): 6 genomic behavioral probes, Logit Lens, Direct Logit Attribution, full 9-vs-32 head taxonomy, causal activation patching, FFN neuron selectivity, and representation geometry. |
+| `REPORT.md` | Accessible executive summary of the entire project highlighting the five most important empirical & mechanistic findings with key figures. |
 | `NOTES.md` | Plain-language companion: concept deep-dives + a full glossary. Read alongside the notebook or on its own. |
+| `docs/slides.html` | Interactive 14-slide lecture deck with speaker notes, code walkthroughs, and result figures for teaching this notebook end-to-end. |
 | `diagrams/` | The figures used throughout (pipeline, tokenization, attention mask, Transformer block, plus real result plots). |
 
 ## What you'll actually do
