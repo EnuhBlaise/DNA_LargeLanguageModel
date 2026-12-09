@@ -5,7 +5,6 @@ REPORT.md
 *.pptx
 *.key
 /docs/*.html
-/docs/_config.yml
 
 # Local editor, notebook, Python, and operating system files
 .DS_Store
