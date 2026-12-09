@@ -5,9 +5,27 @@ I think this technology is fascinating. I want to explore modeling biological se
 
 A hands-on tutorial for training a DNA language model from scratch on **real genome data**. Built for people new to machine learning: every concept is explained (i hope :)) the first time it appears.
 
-## What's inside
 
-| File | What it is | (of course, I will update this as the project grows)
+## Summary
+
+### Transformer Architecture
+The full DNAGPT stack: embeddings → N× transformer blocks (causal self-attention + feed-forward) → language model head.
+
+![Transformer Architecture](docs/figures/transformer_architecture.png)
+
+### Training — Loss & Perplexity Curves
+Loss and perplexity dropping below both baselines across 3 000 training iterations.
+
+![Loss and Perplexity Curves](docs/figures/loss_perplexity.png)
+
+### Evaluation — Real vs Generated 3-mer Frequencies
+Side-by-side 3-mer frequency comparison between real genome sequence and model-generated DNA (correlation ≈ 0.96).
+
+![3-mer Frequency Comparison](docs/figures/kmer_comparison.png)
+
+## What's inside so far
+
+| File | What it is | 
 |------|-----------|
 | `dna_language_model_tutorial.ipynb` | The main event. A runnable notebook that downloads real genomes, builds a Transformer from scratch in PyTorch, trains it, evaluates it, and generates new DNA. Explanations interleaved with code. |
 | `dna_ablation_heads_and_blocks.ipynb` | Controlled research ablation notebook investigating how attention head size (`d_h`), block depth (`n_layer`), block width (`n_embd`), and FFN expansion (`ffn_mult`) impact prediction perplexity, biological k-mer fidelity, and attention patterns. |
@@ -16,6 +34,8 @@ A hands-on tutorial for training a DNA language model from scratch on **real gen
 | `NOTES.md` | Plain-language companion: concept deep-dives + a full glossary. Read alongside the notebook or on its own. |
 | `docs/slides.html` | Interactive 14-slide lecture deck with speaker notes, code walkthroughs, and result figures for teaching this notebook end-to-end. |
 | `diagrams/` | The figures used throughout (pipeline, tokenization, attention mask, Transformer block, plus real result plots). |
+
+(of course, I will update this as the project grows)
 
 ## What you'll actually do
 
@@ -47,23 +67,6 @@ Then run cells top to bottom.
 ## Expected result
 
 Validation **perplexity** drops from ~4.9 to about **3.7**, beating both the uniform baseline (4.0) and the base-composition baseline (~3.87) — demonstrating the model learned real dependencies between bases, not just letter frequencies. Generated DNA reproduces real 3-mer frequencies with correlation ~0.7–0.8.
-
-## Figures
-
-### Transformer Architecture
-The full DNAGPT stack: embeddings → N× transformer blocks (causal self-attention + feed-forward) → language model head.
-
-![Transformer Architecture](docs/figures/transformer_architecture.png)
-
-### Training — Loss & Perplexity Curves
-Loss and perplexity dropping below both baselines across 3 000 training iterations.
-
-![Loss and Perplexity Curves](docs/figures/loss_perplexity.png)
-
-### Evaluation — Real vs Generated 3-mer Frequencies
-Side-by-side 3-mer frequency comparison between real genome sequence and model-generated DNA (correlation ≈ 0.96).
-
-![3-mer Frequency Comparison](docs/figures/kmer_comparison.png)
 
 ## A note on the data
 
