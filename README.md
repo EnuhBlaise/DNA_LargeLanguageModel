@@ -1,7 +1,6 @@
-# Train a Small DNA Language Model — Beginner Tutorial
+# Research with a Nano DNAGPT Language Model
 
-
-Building a GPT-style genome language model with architecture ablations and causal circuit analysis.
+Building a Nano GPT-style genome language model with architecture ablations and causal circuit analysis.
 
 
 ## Summary
