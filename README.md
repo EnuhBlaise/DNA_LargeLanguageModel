@@ -5,6 +5,8 @@ Building a GPT-style genome language model with architecture ablations and causa
 
 
 ## Summary
+I explored what the genome language model Learns: Depth, Attention and Emergent Circuits. Full reporting is available here. 
+https://blaiseenuh.com/posts/dna-language-model-report.html
 
 ### Transformer Architecture
 The full DNAGPT stack: embeddings → N× transformer blocks (causal self-attention + feed-forward) → language model head.
